@@ -1,0 +1,55 @@
+First, launch Jupyter Lab:
+
+[source,bash,run]
+----
+jupyter notebook --ip=* --no-browser --allow-root -NotebookApp.password='redhat' -NotebookApp.token='redhat' --notebook-dir="/root/notebook"
+----
+
+____
+Explanation of the command: * `+jupyter notebook+` specifies that you
+want to create a Jupyter Notebook * `+-ip=*+` allows the notebook to
+accept connections from any IP address * `+--no-browser+` stops the
+program from trying to open the browser on the system hosting the server
+* `+--allow-root+` allows you to run a Jupyter server as the root user *
+`+-NotebookApp.password='redhat'+` sets the password to `+redhat+` *
+`+-NotebookApp.token='redhat'+` sets the login token to `+redhat+` *
+`+--notebook-dir="/root/notebook"+` sets the folder for your Jupyter to
+a subdirectory of your root directory called `+notebook+`. This
+directory and the files inside it were created by this lab.
+____
+
+Click on the `+Jupyter Notebook+` tab near the top of the lab window.
+This will open your Jupyter Notebook in a new tab.
+
+When presented with a login screen, enter `+redhat+` into the password
+box and click `+Log in+`.
+image:../assets/jupyter-login.png[../assets/jupyter-login]
+
+When you reach the notebook’s main menu, click on the check box to the
+left of `+population.ipynb+`, and then click open.
+image:../assets/jupyter_open.png[../assets/jupyter_open]
+
+First, take a look at the Jupyter Notebook. You’ll notice that is
+structured as code surrounded by formatted text, offering context as to
+what the code is doing. In its current state, there is no visible output
+from your code. To view the output of your code, you will need to run
+the program.
+
+To run all of the code, click on the button pictured below:
+image:../assets/jupyter_play_neural.png[../assets/jupyter_play_neural]
+
+Next, you will be prompted with a dialog box asking whether you wish to
+restart the kernel. Click `+Restart+`.
+image:../assets/jupyter_confirm.png[../assets/jupyter_confirm] The
+kernel will restart and your program will run. This will take a few
+seconds to finish.
+
+The output should look like this: Part 1 output sample:
+image:../assets/jupyter_part1_output.png[../assets/jupyter_part1_output]
+
+Part 2 output sample:
+image:../assets/jupyter_part2_output.png[../assets/jupyter_part2_output]
+
+You have now successfully used a Jupyter Notebook in Red Hat Enterprise
+Linux! This concludes the lab instructions, but feel free to explore and
+modify the Jupyter Notebook in this virtual machine.

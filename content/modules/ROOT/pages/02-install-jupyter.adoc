@@ -1,0 +1,28 @@
+First, activate your virtual environment by running the following
+command:
+
+[source,bash,run]
+----
+conda activate jupyter
+----
+
+Once you have activated the virtual environment, the command line should
+look like this:
+
+Run the following command to install Jupyter Lab:
+
+[source,bash,run]
+----
+pip install jupyter
+----
+
+Next, install Matplotlib, Numpy, and Pandas:
+
+[source,bash,run]
+----
+pip install matplotlib numpy pandas
+----
+
+Jupyter Lab will host your Jupyter Notebooks, Matplotlib is for output
+visualization, and both Pandas and Numpy are for data analysis. continue
+to the next step to run a Jupyter Notebook.

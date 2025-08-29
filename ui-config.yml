@@ -1,0 +1,18 @@
+---
+antora:
+  name: modules
+  dir: www
+  modules:
+    - name: "01-install-conda"
+      label: "Install Conda"
+      solveButton: false
+    - name: "02-install-jupyter"
+      label: "Install Jupyter"
+      solveButton: false
+    - name: "03-using-your-jupyter-notebook"
+      label: "Using Your Jupyter Notebook"
+      solveButton: false
+
+tabs:
+  - name: ">_ terminal"
+    url: /wetty_rhel/ssh/root
